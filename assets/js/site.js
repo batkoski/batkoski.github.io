@@ -23,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
     reveals.forEach((el) => el.classList.add('is-in'));
   }
 
-  // Hero words: hover retypes "writes" and rebuilds "builds", cycling the accent color
+  // Hero words: hover retypes "job" and rebuilds "builds", cycling the accent color
   const tones = ['var(--clay)', 'var(--moss)', 'var(--ochre)'];
   document.querySelectorAll('.mark').forEach((mark) => {
     const word = mark.textContent.trim();

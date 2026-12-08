@@ -1,10 +1,15 @@
-- title: AWS App Studio documentation
-  note: Sole writer for the builder and admin guides at GA.
-  year: 2024
-  url: https://docs.aws.amazon.com/appstudio/latest/userguide/welcome.html
+- title: Redesigning the product landing page
+  note: Took a teammate's prototype to a shipped redesign on AWS's new design system, mobile included.
+  year: 2026
+- title: Greetings that know your day
+  note: Home and chat greetings that change with the time of day and what's on your plate, across web, desktop, and mobile.
+  year: 2026
+- title: In-product nudges
+  note: Owned the nudge system, including limits on how often they show up so they help instead of nag.
+  year: 2026
 - title: Sorting 1,500 customer tickets with Amazon Bedrock
   note: Used traffic data and an LLM to turn a backlog into a roadmap.
   year: 2024
 - title: Fit & Finish reviews
-  note: Design and copy feedback across 50+ pre-launch reviews.
+  note: Design feedback across 50+ pre-launch reviews.
   year: 2025
